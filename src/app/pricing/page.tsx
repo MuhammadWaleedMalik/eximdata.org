@@ -399,7 +399,7 @@ export default function Pricing() {
             <div className="text-white">
               <h2 className="text-3xl font-bold mb-4">Schedule A Demo</h2>
               <p className="mb-6">Get a personalized walkthrough of EximData's powerful trade intelligence platform.</p>
-              <div className="space-y-3"><p><strong>Email:</strong> demo@eximdata.com</p><p><strong>Phone:</strong> +1 (888) 123-4567</p><p><strong>WhatsApp:</strong> +1 (888) 123-4567</p></div>
+              <div className="space-y-3"><p><strong>Email:</strong> demo@eximdata.com</p><p><strong>Phone:</strong> 12345678</p><p><strong>WhatsApp:</strong> 12345678</p></div>
             </div>
             <div className="bg-white rounded-xl shadow-xl p-8">
               <form className="space-y-4">

@@ -407,8 +407,8 @@ export default function About() {
                 <p className="text-gray-200 mb-6">Get a personalized walkthrough of Volza's powerful trade intelligence platform.</p>
                 <div className="space-y-3 text-white">
                   <p><strong>Email:</strong> affiliate@volza.com</p>
-                  <p><strong>Phone:</strong> +1 (888) 123-4567</p>
-                  <p><strong>WhatsApp:</strong> +1 (888) 123-4567</p>
+                  <p><strong>Phone:</strong> 12345678</p>
+                  <p><strong>WhatsApp:</strong> 12345678</p>
                 </div>
               </div>
               <div className="p-8">

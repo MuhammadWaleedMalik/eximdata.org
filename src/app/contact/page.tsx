@@ -20,8 +20,8 @@ export default function Contact() {
           {/* Contact Info */}
           <div className="lg:col-span-1 space-y-6">
             {[
-              { icon: <FaPhone />, title: "Call Us", detail: "+1 (555) 000-0000", sub: "Mon-Fri, 9am - 6pm" },
-              { icon: <FaEnvelope />, title: "Email Us", detail: "support@eximdata.com", sub: "Online 24/7" },
+              { icon: <FaPhone />, title: "Call Us", detail: "12345678", sub: "Mon-Fri, 9am - 6pm" },
+              { icon: <FaEnvelope />, title: "Email Us", detail: "eximdata@info.com", sub: "Online 24/7" },
               { icon: <FaMapMarkerAlt />, title: "Visit Us", detail: "123 Trade Center, Suite 500", sub: "New York, NY 10001" },
               { icon: <FaHeadset />, title: "Live Chat", detail: "Available on Dashboard", sub: "Average response: 2 mins" }
             ].map((item, i) => (
@@ -62,7 +62,7 @@ export default function Contact() {
                 </div>
                 <div className="space-y-2">
                   <label className="text-sm font-bold text-slate-700">Phone Number</label>
-                  <input type="text" placeholder="+1 (555) 000-0000" className="w-full bg-slate-50 border-none rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500 transition-all" />
+                  <input type="text" placeholder="12345678" className="w-full bg-slate-50 border-none rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-blue-500 transition-all" />
                 </div>
                 <div className="space-y-2">
                   <label className="text-sm font-bold text-slate-700">Subject</label>

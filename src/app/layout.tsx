@@ -16,7 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "EximData - Grow Global | Global Trade Intelligence Platform",
+  icons: {"icon":"/eximdata.ico"},
+
+  title: "eximdata",
   description: "EximData provides comprehensive global trade data, market intelligence, and supply chain insights to help businesses grow globally.",
 };
 
