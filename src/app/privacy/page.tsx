@@ -59,7 +59,7 @@ export default function PrivacyPolicy() {
               <h2 className="text-2xl font-bold text-slate-900 mb-4">5. Contact Information</h2>
               <p>
                 To ask questions or comment about this privacy policy and our privacy practices, contact us at: 
-                <strong> eximdata@info.com</strong>
+                <strong> contact@eximdata.invalid</strong>
               </p>
             </section>
           </div>

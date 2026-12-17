@@ -30,7 +30,7 @@ const faqs = [
   }
 ];
 
-const AccordionItem = ({ question, answer }) => {
+const AccordionItem = ({ question, answer }: { question: string; answer: string }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (

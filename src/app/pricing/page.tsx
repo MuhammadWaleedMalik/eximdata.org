@@ -193,7 +193,7 @@ const faqData = [
 // ============================================================================
 // FADE IN ANIMATION
 // ============================================================================
-function FadeInUp({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number; className?: string }) {
+function FadeInUp({ children, delay = 0, className = "", style }: { children: React.ReactNode; delay?: number; className?: string; style?: React.CSSProperties }) {
   const controls = useAnimation();
   const ref = React.useRef(null);
   const inView = useInView(ref, { once: true, amount: 0.2 });
@@ -203,7 +203,7 @@ function FadeInUp({ children, delay = 0, className = "" }: { children: React.Rea
   }, [controls, inView]);
 
   return (
-    <motion.div ref={ref} initial="hidden" animate={controls} variants={{ hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6, delay } } }} className={className}>
+    <motion.div ref={ref} initial="hidden" animate={controls} variants={{ hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6, delay } } }} className={className} style={style}>
       {children}
     </motion.div>
   );
@@ -259,7 +259,7 @@ export default function Pricing() {
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {pricingPlans.map((plan, index) => (
-              <motion.div key={index} whileHover={{ y: -8 }} transition={{ duration: 0.3 }} className={`rounded-xl overflow-hidden shadow-lg ${plan.highlight ? "ring-2" : ""}`} style={plan.highlight ? { ringColor: ACCENT_COLOR } : {}}>
+              <motion.div key={index} whileHover={{ y: -8 }} transition={{ duration: 0.3 }} className={`rounded-xl overflow-hidden shadow-lg ${plan.highlight ? "ring-2" : ""}`} style={plan.highlight ? { boxShadow: "0 0 0 2px " + ACCENT_COLOR } : {}}>
                 {plan.popular && <div className="text-center text-white text-sm font-semibold py-1" style={{ backgroundColor: ACCENT_COLOR }}>MOST POPULAR</div>}
                 <div className="p-6" style={{ backgroundColor: BG_WHITE }}>
                   <h3 className="text-2xl font-bold mb-2" style={{ color: PRIMARY_COLOR }}>{plan.name}</h3>

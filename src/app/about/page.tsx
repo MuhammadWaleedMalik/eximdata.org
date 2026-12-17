@@ -162,7 +162,7 @@ const faqData = [
 // ============================================================================
 // ANIMATION COMPONENT
 // ============================================================================
-function FadeInUp({ children, delay = 0, className = "" }: { children: React.ReactNode; delay?: number; className?: string }) {
+function FadeInUp({ children, delay = 0, className = "", style }: { children: React.ReactNode; delay?: number; className?: string; style?: React.CSSProperties }) {
   const controls = useAnimation();
   const ref = React.useRef(null);
   const inView = useInView(ref, { once: true, amount: 0.2 });
@@ -172,7 +172,7 @@ function FadeInUp({ children, delay = 0, className = "" }: { children: React.Rea
   }, [controls, inView]);
   
   return (
-    <motion.div ref={ref} initial="hidden" animate={controls} variants={{ hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6, delay } } }} className={className}>
+    <motion.div ref={ref} initial="hidden" animate={controls} variants={{ hidden: { opacity: 0, y: 50 }, visible: { opacity: 1, y: 0, transition: { duration: 0.6, delay } } }} className={className} style={style}>
       {children}
     </motion.div>
   );

@@ -21,7 +21,7 @@ export default function Contact() {
           <div className="lg:col-span-1 space-y-6">
             {[
               { icon: <FaPhone />, title: "Call Us", detail: "12345678", sub: "Mon-Fri, 9am - 6pm" },
-              { icon: <FaEnvelope />, title: "Email Us", detail: "eximdata@info.com", sub: "Online 24/7" },
+              { icon: <FaEnvelope />, title: "Email Us", detail: "contact@eximdata.invalid", sub: "Online 24/7" },
               { icon: <FaMapMarkerAlt />, title: "Visit Us", detail: "123 Trade Center, Suite 500", sub: "New York, NY 10001" },
               { icon: <FaHeadset />, title: "Live Chat", detail: "Available on Dashboard", sub: "Average response: 2 mins" }
             ].map((item, i) => (
