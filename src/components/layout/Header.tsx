@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { FaWhatsapp, FaChevronDown } from 'react-icons/fa';
+import { FaEnvelope, FaChevronDown } from 'react-icons/fa';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useAuth } from '@/context/AuthContext';
 
@@ -129,8 +129,8 @@ const Header = () => {
 
           {/* User & Auth */}
           <div className="flex items-center gap-5 ml-2">
-            <a href="https://wa.me/123456789" target="_blank" rel="noopener noreferrer">
-              <FaWhatsapp className="text-2xl text-[#25D366] hover:scale-110 transition-transform cursor-pointer" />
+            <a href="/contact" aria-label="Contact EximData">
+              <FaEnvelope className="text-2xl text-[#25D366] hover:scale-110 transition-transform cursor-pointer" />
             </a>
             
             {user ? (
@@ -165,7 +165,7 @@ const Header = () => {
 
         {/* Mobile Menu Button placeholder */}
         <div className="lg:hidden flex items-center gap-4">
-          <FaWhatsapp className="text-2xl text-[#25D366]" />
+          <FaEnvelope className="text-2xl text-[#25D366]" />
           <button className="p-2">
             <div className="w-6 h-0.5 bg-slate-800 mb-1.5"></div>
             <div className="w-6 h-0.5 bg-slate-800 mb-1.5"></div>
