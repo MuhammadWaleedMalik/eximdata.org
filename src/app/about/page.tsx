@@ -24,7 +24,7 @@ const BG_GRAY = "#f0f4f8";
 // HERO SECTION
 // ============================================================================
 const heroData = {
-  heading: "Earn Upto 21% Referral Fee with Volza",
+  heading: "Earn Upto 21% Referral Fee with EximData",
   subheading: "Help your network grow their business with the world's most trusted export-import data platform.",
   ctaText: "Start Earning Today",
   ctaLink: "/affiliate/join",
@@ -54,20 +54,20 @@ const problemData = {
     { title: "No Support, No Success", description: "You're left to figure it out alone — no training, no materials, no guidance. Worse, you pay to join and get nothing in return." },
     { title: "You're in the Dark", description: "No tracking. No updates. No clue what's working. When programs hide your performance data, you can't optimize — or trust them." },
   ],
-  solution: "Volza changes the game with the right tools, real support, and full transparency — all built to help you win.",
+  solution: "EximData changes the game with the right tools, real support, and full transparency — all built to help you win.",
 };
 
 // ============================================================================
 // EARNING SECTION
 // ============================================================================
 const earningData = {
-  heading: "Earn $1,000+/month by sharing Volza — the trusted export-import data platform",
+  heading: "Earn $1,000+/month by sharing EximData — the trusted export-import data platform",
   points: [
     { icon: FaCheck, text: "No joining fee", description: "Start earning immediately with zero costs" },
     { icon: FaChartLine, text: "up to 21% commission", description: "Earn more as you refer more customers" },
     { icon: FaDollarSign, text: "$100 off for your referrals", description: "Give your network an exclusive discount" },
   ],
-  description: "Volza is built for affiliate success: real-time tracking, transparent payouts, and ready-to-use marketing tools let you start earning from day one. Whether you're a marketer, entrepreneur, or insider, Volza gives you everything you need to turn your network into income — minus the friction.",
+  description: "EximData is built for affiliate success: real-time tracking, transparent payouts, and ready-to-use marketing tools let you start earning from day one. Whether you're a marketer, entrepreneur, or insider, EximData gives you everything you need to turn your network into income — minus the friction.",
 };
 
 // ============================================================================
@@ -78,7 +78,7 @@ const stepsData = [
     step: "Step 1",
     title: "Join For Free & Start Earning",
     description: "Sign up, verify your email, and unlock your dashboard in under 2 minutes. No joining fees, no delays.",
-    subtext: "Volza offers two powerful ways to earn — pick the one that fits your style best.",
+    subtext: "EximData offers two powerful ways to earn — pick the one that fits your style best.",
     badge: "Strategic Affiliate",
     badgeDesc: "Promote directly and earn more. Ideal for influencers, business professionals, or anyone with a large audience. Perfect for Email lists, webinars, YouTube, B2B networks",
     badgeFeature: "Earn Up to 21% commission on every direct sale • No tiers, no complexity — just big payouts",
@@ -96,7 +96,7 @@ const stepsData = [
   {
     step: "Step 3",
     title: "Transparent and Real-Time Tracking",
-    description: "Volza offers each affiliate access to a dedicated Post Affiliate Pro portal, enabling them to track referrals, clicks, signups, pipeline status, and earning in a fully transparent and real-time manner.",
+    description: "EximData offers each affiliate access to a dedicated Post Affiliate Pro portal, enabling them to track referrals, clicks, signups, pipeline status, and earning in a fully transparent and real-time manner.",
     ctaText: "Join Now — It's Free",
     ctaLink: "/affiliate/join",
     note: "No cost to start. Just sign up and start earning.",
@@ -107,7 +107,7 @@ const stepsData = [
 // BENEFITS SECTION
 // ============================================================================
 const benefitsData = [
-  { icon: FaShieldAlt, title: "Trusted Brand", description: "Volza is the industry's most trusted name in export-import data — with 25,000+ clients worldwide." },
+  { icon: FaShieldAlt, title: "Trusted Brand", description: "EximData is the industry's most trusted name in export-import data — with 25,000+ clients worldwide." },
   { icon: FaChartLine, title: "Proven & helpful Product", description: "Help businesses discover new markets, connect with buyers, and source reliable suppliers — all through verified trade data." },
   { icon: FaUsers, title: "Real Growth Potential", description: "Your consistent efforts earn consistent rewards — with performance-based tiers that scale your income as you grow." },
   { icon: FaEye, title: "Advanced Tracking", description: "Track every click, lead, and sale in real time with our third-party dashboard (Partnerstack)." },
@@ -120,19 +120,19 @@ const benefitsData = [
 // ============================================================================
 const testimonialsData = [
   {
-    quote: "Volza delivers real value — and real commissions. As an affiliate, I look for products that convert well and help my audience. Volza does both. Since promoting it, my earnings have grown steadily and my audience keeps coming back.",
+    quote: "EximData delivers real value — and real commissions. As an affiliate, I look for products that convert well and help my audience. EximData does both. Since promoting it, my earnings have grown steadily and my audience keeps coming back.",
     author: "Rajeev Saini",
     title: "YouTuber & Business Trainer",
     rating: 5,
   },
   {
-    quote: "A must-have for anyone in export-import. Volza solves a real problem — access to reliable trade data. It's easy to promote, drives high conversions, and the feedback from my audience has been nothing but positive.",
+    quote: "A must-have for anyone in export-import. EximData solves a real problem — access to reliable trade data. It's easy to promote, drives high conversions, and the feedback from my audience has been nothing but positive.",
     author: "Kathryn Read",
     title: "Export Sales & Marketing Consultant",
     rating: 5,
   },
   {
-    quote: "Reliable data, awesome commissions — win-win. Volza is a no-brainer for anyone in the trade business. It's trusted, converts well, and brings serious long-term value. My commissions have been consistent since day one.",
+    quote: "Reliable data, awesome commissions — win-win. EximData is a no-brainer for anyone in the trade business. It's trusted, converts well, and brings serious long-term value. My commissions have been consistent since day one.",
     author: "Pravin Lath",
     title: "Trade & Sourcing Coach",
     rating: 5,
@@ -152,10 +152,10 @@ const whySignUpData = [
 // FAQ DATA
 // ============================================================================
 const faqData = [
-  { question: "How does Volza's affiliate program work?", answer: "You sign up for free, get your unique referral link, share it with your network, and earn up to 21% commission on every verified sale made through your link." },
+  { question: "How does EximData's affiliate program work?", answer: "You sign up for free, get your unique referral link, share it with your network, and earn up to 21% commission on every verified sale made through your link." },
   { question: "Is it free to join the program?", answer: "Yes, absolutely free. There are no joining fees or hidden costs." },
   { question: "What kind of promotions are allowed?", answer: "You can promote through social media, email, webinars, YouTube, blogs, and any other legitimate marketing channels." },
-  { question: "Are there any restrictions or prohibited promotions?", answer: "Spam, paid ads using Volza brand keywords, and misleading claims are prohibited." },
+  { question: "Are there any restrictions or prohibited promotions?", answer: "Spam, paid ads using EximData brand keywords, and misleading claims are prohibited." },
   { question: "When and how will I get paid?", answer: "Payouts are processed monthly via PayPal, bank transfer, or other available methods once you reach the minimum threshold." },
 ];
 
@@ -346,7 +346,7 @@ export default function About() {
       <FadeInUp className="py-20" style={{ backgroundColor: PRIMARY_COLOR }}>
         <div className="container mx-auto px-6 text-white">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-4">Why Sign Up?</h2>
-          <p className="text-center text-gray-200 max-w-2xl mx-auto mb-12">Discover a program that pays you to help others succeed. Whether you're looking for extra income, recognition, or the satisfaction of making an impact — Volza delivers all three.</p>
+          <p className="text-center text-gray-200 max-w-2xl mx-auto mb-12">Discover a program that pays you to help others succeed. Whether you're looking for extra income, recognition, or the satisfaction of making an impact — EximData delivers all three.</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {whySignUpData.map((item, index) => {
               const Icon = item.icon;
@@ -362,18 +362,18 @@ export default function About() {
         </div>
       </FadeInUp>
 
-      {/* ===== VOLZA ADVANTAGE ===== */}
+      {/* ===== EximData ADVANTAGE ===== */}
       <FadeInUp className="py-20" style={{ backgroundColor: BG_LIGHT }}>
         <div className="container mx-auto px-6 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ color: PRIMARY_COLOR }}>The Volza Advantage</h2>
-          <p className="text-gray-600 max-w-2xl mx-auto mb-8">Over 700+ affiliates have helped more than 6,000+ businesses grow using Volza's data — without cold outreach, heavy selling, or complex tools.</p>
+          <h2 className="text-3xl md:text-4xl font-bold mb-4" style={{ color: PRIMARY_COLOR }}>The EximData Advantage</h2>
+          <p className="text-gray-600 max-w-2xl mx-auto mb-8">Over 700+ affiliates have helped more than 6,000+ businesses grow using EximData's data — without cold outreach, heavy selling, or complex tools.</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
             <div className="p-4"><FaDollarSign className="mx-auto text-3xl mb-2" style={{ color: ACCENT_COLOR }} /><p className="font-semibold">Start Earning $1,000+/month</p></div>
             <div className="p-4"><FaTimes className="mx-auto text-3xl mb-2" style={{ color: ACCENT_COLOR }} /><p className="font-semibold">No more wasting time on low-paying programs</p></div>
             <div className="p-4"><FaClock className="mx-auto text-3xl mb-2" style={{ color: ACCENT_COLOR }} /><p className="font-semibold">Get started in minutes, not weeks</p></div>
           </div>
           <Link href="/affiliate/join" className="inline-flex items-center gap-2 px-8 py-3 rounded-lg font-semibold text-white transition hover:opacity-90" style={{ backgroundColor: PRIMARY_COLOR }}>
-            Join Volza Now — It's Free <FaArrowRight />
+            Join EximData Now — It's Free <FaArrowRight />
           </Link>
         </div>
       </FadeInUp>
@@ -382,7 +382,7 @@ export default function About() {
       <FadeInUp className="py-20" style={{ backgroundColor: BG_WHITE }}>
         <div className="container mx-auto px-6">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-4" style={{ color: PRIMARY_COLOR }}>Frequently Asked Questions</h2>
-          <p className="text-center text-gray-600 mb-12">Get to Know Volza Better</p>
+          <p className="text-center text-gray-600 mb-12">Get to Know EximData Better</p>
           <div className="max-w-3xl mx-auto space-y-4">
             {faqData.map((faq, index) => (
               <div key={index} className="border rounded-lg overflow-hidden">
@@ -404,9 +404,9 @@ export default function About() {
             <div className="grid grid-cols-1 md:grid-cols-2">
               <div className="p-8" style={{ backgroundColor: PRIMARY_COLOR }}>
                 <h3 className="text-2xl font-bold text-white mb-4">Schedule A Demo</h3>
-                <p className="text-gray-200 mb-6">Get a personalized walkthrough of Volza's powerful trade intelligence platform.</p>
+                <p className="text-gray-200 mb-6">Get a personalized walkthrough of EximData's powerful trade intelligence platform.</p>
                 <div className="space-y-3 text-white">
-                  <p><strong>Email:</strong> affiliate@volza.com</p>
+                  <p><strong>Email:</strong> contact@eximdata.invalid</p>
                   <p><strong>Phone:</strong> 12345678</p>
                   <p><strong>WhatsApp:</strong> 12345678</p>
                 </div>

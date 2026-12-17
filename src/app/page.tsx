@@ -146,7 +146,7 @@ const blogData = [
     title: "Finding Profitable Export Markets: A Practical Guide to HS Code Trade Data",
     readTime: "7 min",
     description: "Most exporters make the same costly mistake when they enter international markets. They choose countries based on assumptions, competitor activity, or wherever it seems obvious. The end result? Wasted resources, lost opportunities, and months of effort with little return.",
-    author: "Volza Success Team",
+    author: "EximData Success Team",
     date: "06 Mar 2026",
     imageKey: "blog1",
   },
@@ -154,7 +154,7 @@ const blogData = [
     title: "Eco-Friendly Imports and Exports: How Data Drives Sustainable Trade Trends",
     readTime: "3 min",
     description: "Sustainability in Global Trade: Making Sure Eco-Friendly Goods Move Right In a time when climate woes and harming nature are big worries, making global trade green has gone from a cool idea to a must.",
-    author: "Volza Success Team",
+    author: "EximData Success Team",
     date: "12 Jun 2025",
     imageKey: "blog2",
   },
@@ -162,23 +162,23 @@ const blogData = [
     title: "Accelerating Trade Decisions: AI-Powered Insights for Import-Export Professionals in 2025",
     readTime: "4 min",
     description: "In the fast world of world trade, being able to look at data well and quickly can make the difference between grabbing new chances or falling behind others.",
-    author: "Volza Success Team",
+    author: "EximData Success Team",
     date: "11 Jun 2025",
     imageKey: "blog3",
   },
   {
-    title: "Digital Trade Insights: How Volza Is Rendering Manual Search Obsolete",
+    title: "Digital Trade Insights: How EximData Is Rendering Manual Search Obsolete",
     readTime: "3 min",
     description: "The Rise of Digital Trade Tools: Why Old Ways of Finding Buyers is Old News In the fast-moving world of global trade, digital tech has brought new times for exporters.",
-    author: "Volza Success Team",
+    author: "EximData Success Team",
     date: "10 Jun 2025",
     imageKey: "blog4",
   },
   {
-    title: "Volza's Comprehensive Guide to Export Compliance in the US and UAE for 2025",
+    title: "EximData's Comprehensive Guide to Export Compliance in the US and UAE for 2025",
     readTime: "3 min",
     description: "Exporting to the USA or UAE? Compliance Rules You Mustn't Skip in 2025: A Guide by Country for New Compliance",
-    author: "Volza Success Team",
+    author: "EximData Success Team",
     date: "09 Jun 2025",
     imageKey: "blog5",
   },
@@ -186,7 +186,7 @@ const blogData = [
     title: "Harnessing Opportunities: India's Major Imports and Market Trends in 2025",
     readTime: "3 min",
     description: "Top 10 Most Imported Items in India for 2025 – Tips for Sellers By 2025, India is a key player in the world trade game.",
-    author: "Volza Success Team",
+    author: "EximData Success Team",
     date: "05 Jun 2025",
     imageKey: "blog6",
   },
@@ -433,7 +433,7 @@ export default function HomePage() {
             <div className="bg-white rounded-xl shadow-lg p-6">
               <div className="flex items-center gap-3 mb-4">
                 <FaChartLine size={40} style={{ color: PRIMARY_COLOR }} />
-                <h3 className="text-xl font-bold" style={{ color: PRIMARY_COLOR }}>Volza's Solution</h3>
+                <h3 className="text-xl font-bold" style={{ color: PRIMARY_COLOR }}>EximData's Solution</h3>
               </div>
               <img src="https://placehold.co/500x300/1a5f7a/white?text=Solution+Dashboard" alt="Solution Dashboard" className="rounded-lg w-full" />
             </div>
@@ -471,7 +471,7 @@ export default function HomePage() {
 
       {/* ===== PAGE 9: IMAGE BANNER 1 ===== */}
       <div className="w-full cursor-pointer hover:opacity-95 transition">
-        <img src="/3.png" alt="Why Choose Volza" className="w-full h-auto" />
+        <img src="/3.png" alt="Why Choose EximData" className="w-full h-auto" />
       </div>
 
       {/* ===== PAGE 10: IMAGE BANNER 2 ===== */}

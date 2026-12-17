@@ -39,7 +39,7 @@ const imagesArray = {
 const heroData = {
   heading: "Global Trade Intelligence Tools",
   subheading: "Explore the Tools Powering Smarter Global Trade",
-  description: "Volza offers 29+ specialized tools built around real trade workflows—used daily by importers, exporters, and sourcing teams. Whether you're finding buyers, managing suppliers, expanding into markets, or outmaneuvering competitors—there's a Volza tool built for it. Explore by category and role.",
+  description: "EximData offers 29+ specialized tools built around real trade workflows—used daily by importers, exporters, and sourcing teams. Whether you're finding buyers, managing suppliers, expanding into markets, or outmaneuvering competitors—there's a EximData tool built for it. Explore by category and role.",
   ctaText: "Start Exploring now",
   ctaLink: "/features/explore",
 };
@@ -51,7 +51,7 @@ const intelligenceTools = [
   {
     title: "Buyer Intelligence",
     role: "Buyer Intelligence for Exporters",
-    description: "Exporters use Buyer Intelligence to discover and close high-fit global buyers. From shipment-backed discovery to direct decision-maker contact, Volza helps export sales teams qualify faster, prioritize better, and protect high-value relationships.",
+    description: "Exporters use Buyer Intelligence to discover and close high-fit global buyers. From shipment-backed discovery to direct decision-maker contact, EximData helps export sales teams qualify faster, prioritize better, and protect high-value relationships.",
     imageKey: "buyerIntelligence",
     imageOnRight: true,
     icon: FaUsers,
@@ -59,7 +59,7 @@ const intelligenceTools = [
   {
     title: "Supplier Intelligence",
     role: "Supplier Intelligence for Importers",
-    description: "Importers use Supplier Intelligence to build a resilient, cost-effective supply network. Volza's tools let sourcing teams discover reliable suppliers, benchmark pricing, monitor supplier risks, and avoid overdependence on a single region or vendor.",
+    description: "Importers use Supplier Intelligence to build a resilient, cost-effective supply network. EximData's tools let sourcing teams discover reliable suppliers, benchmark pricing, monitor supplier risks, and avoid overdependence on a single region or vendor.",
     imageKey: "supplierIntelligence",
     imageOnRight: false,
     icon: FaBuilding,
@@ -67,7 +67,7 @@ const intelligenceTools = [
   {
     title: "Product Intelligence",
     role: "Product Intelligence for Trade Teams",
-    description: "Product and sourcing teams use this to identify high-margin SKUs and market-driven trends. Whether importing or exporting, Volza helps teams track what's rising, avoid saturation, and align product decisions with global shipment insights.",
+    description: "Product and sourcing teams use this to identify high-margin SKUs and market-driven trends. Whether importing or exporting, EximData helps teams track what's rising, avoid saturation, and align product decisions with global shipment insights.",
     imageKey: "productIntelligence",
     imageOnRight: true,
     icon: FaBox,
@@ -75,7 +75,7 @@ const intelligenceTools = [
   {
     title: "Market Intelligence",
     role: "Market Intelligence for Growth Strategy",
-    description: "Exporters and importers rely on market intelligence to choose the right countries and regions to grow. With tools for spotting growth zones, analyzing duties, monitoring instability, and optimizing entry timing—Volza brings clarity to expansion.",
+    description: "Exporters and importers rely on market intelligence to choose the right countries and regions to grow. With tools for spotting growth zones, analyzing duties, monitoring instability, and optimizing entry timing—EximData brings clarity to expansion.",
     imageKey: "marketIntelligence",
     imageOnRight: false,
     icon: FaGlobe,
@@ -83,7 +83,7 @@ const intelligenceTools = [
   {
     title: "Competitive Intelligence",
     role: "Competitive Trade Intelligence for Everyone",
-    description: "All trade roles use this to track and respond to competitor moves. From pricing battles to buyer targeting and supplier poaching—Volza's tools help you spot the shift, set your strategy, and stay ahead.",
+    description: "All trade roles use this to track and respond to competitor moves. From pricing battles to buyer targeting and supplier poaching—EximData's tools help you spot the shift, set your strategy, and stay ahead.",
     imageKey: "competitiveIntelligence",
     imageOnRight: true,
     icon: FaEye,
@@ -91,7 +91,7 @@ const intelligenceTools = [
   {
     title: "Supply Chain Intelligence",
     role: "Supply Chain Intelligence for Everyone",
-    description: "Importers and exporters use Supply Chain Intelligence to streamline logistics, manage disruptions, and optimize sourcing performance. Volza's tools help you benchmark freight, detect risks across routes, and build flexible, resilient supply networks—backed by real-time shipment data and trend alerts.",
+    description: "Importers and exporters use Supply Chain Intelligence to streamline logistics, manage disruptions, and optimize sourcing performance. EximData's tools help you benchmark freight, detect risks across routes, and build flexible, resilient supply networks—backed by real-time shipment data and trend alerts.",
     imageKey: "supplyChainIntelligence",
     imageOnRight: false,
     icon: FaTruck,
@@ -113,8 +113,8 @@ const countriesData = {
 // TESTIMONIAL SECTION
 // ============================================================================
 const testimonialData = {
-  quote: "Before Volza, we lacked visibility in the global trade market. Now, with their export-import intelligence, we've identified high-demand markets, optimized our supply chain, and outpaced competitors. Real-time alerts and advanced analytics give us a strategic edge.",
-  author: "Volza helps us expand confidently, reduce risks, and make data-backed decisions that fuel our growth — it's become essential to our global trade strategy.",
+  quote: "Before EximData, we lacked visibility in the global trade market. Now, with their export-import intelligence, we've identified high-demand markets, optimized our supply chain, and outpaced competitors. Real-time alerts and advanced analytics give us a strategic edge.",
+  author: "EximData helps us expand confidently, reduce risks, and make data-backed decisions that fuel our growth — it's become essential to our global trade strategy.",
 };
 
 // ============================================================================
@@ -122,19 +122,19 @@ const testimonialData = {
 // ============================================================================
 const reviewsData = [
   {
-    quote: "Thanks to Volza, my profits have gone up by 40%. I now focus on importing products with high margins and high volumes. Best part is Reports just take 5 minutes every month to consume.",
+    quote: "Thanks to EximData, my profits have gone up by 40%. I now focus on importing products with high margins and high volumes. Best part is Reports just take 5 minutes every month to consume.",
     author: "Rashid",
     title: "Manager Procurement",
     rating: 5,
   },
   {
-    quote: "Due to Volza reports, We were able to reduce our import duty by 30%. This had a huge direct impact on our profit margins.",
+    quote: "Due to EximData reports, We were able to reduce our import duty by 30%. This had a huge direct impact on our profit margins.",
     author: "Ana Bush",
     title: "General Manager Supply Chain",
     rating: 5,
   },
   {
-    quote: "Volza helped me discover a new product with 50% margin, huge volumes and 40% growth rate. I have a winner now and expanding rapidly.",
+    quote: "EximData helped me discover a new product with 50% margin, huge volumes and 40% growth rate. I have a winner now and expanding rapidly.",
     author: "Johannes Ohl",
     title: "Head - Sales & Business Development",
     rating: 5,
@@ -146,7 +146,7 @@ const reviewsData = [
 // ============================================================================
 const ctaData = {
   heading: "Use the Same Tools Trusted by Global Trade Leaders",
-  description: "Explore Volza's platform by intelligence category, role, or business outcome. You'll find exactly what you need to close faster, grow smarter, and stay resilient.",
+  description: "Explore EximData's platform by intelligence category, role, or business outcome. You'll find exactly what you need to close faster, grow smarter, and stay resilient.",
   buttons: [
     { text: "Explore All Tools", link: "/features/all", primary: true },
     { text: "See Tools for Exporters", link: "/features/exporters", primary: false },
@@ -287,7 +287,7 @@ export default function FeaturesPage() {
             <div className="grid grid-cols-1 md:grid-cols-2">
               <div className="p-8" style={{ backgroundColor: PRIMARY_COLOR }}>
                 <h3 className="text-2xl font-bold text-white mb-4">Schedule A Demo</h3>
-                <p className="text-gray-200 mb-6">Get a personalized walkthrough of Volza's powerful trade intelligence platform.</p>
+                <p className="text-gray-200 mb-6">Get a personalized walkthrough of EximData's powerful trade intelligence platform.</p>
                 <div className="space-y-3 text-white">
                   <p><strong>Email:</strong> demo@volza.com</p>
                   <p><strong>Phone:</strong> 12345678</p>

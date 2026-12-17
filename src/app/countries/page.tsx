@@ -237,7 +237,7 @@ export default function Countries() {
         </div>
       </FadeInUp>
 
-      {/* ===== VOLZA EXTENSIVE DATA SECTION ===== */}
+      {/* ===== EximData EXTENSIVE DATA SECTION ===== */}
       <FadeInUp className="py-12" style={{ backgroundColor: BG_GRAY }}>
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
@@ -261,7 +261,7 @@ export default function Countries() {
         </div>
       </FadeInUp>
 
-      {/* ===== HOW VOLZA CAN HELP SECTION ===== */}
+      {/* ===== HOW EximData CAN HELP SECTION ===== */}
       <FadeInUp className="py-16" style={{ backgroundColor: BG_WHITE }}>
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-5 gap-4 text-center">
@@ -279,9 +279,9 @@ export default function Countries() {
         <div className="container mx-auto px-6">
           <h2 className="text-3xl font-bold text-center mb-4" style={{ color: PRIMARY_COLOR }}>Honest Reviews from our Customers</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-8">
-            <div className="bg-white p-6 rounded-xl shadow"><div className="flex gap-1 mb-3">{[...Array(5)].map((_,i) => <FaStar key={i} className="text-yellow-400"/>)}</div><p className="italic text-gray-600">"Thanks to Volza, my profits have gone up by 40%..."</p><h4 className="font-bold mt-3">Rashid</h4><p className="text-sm text-gray-500">Manager Procurement</p></div>
-            <div className="bg-white p-6 rounded-xl shadow"><div className="flex gap-1 mb-3">{[...Array(5)].map((_,i) => <FaStar key={i} className="text-yellow-400"/>)}</div><p className="italic text-gray-600">"Due to Volza reports, we reduced import duty by 30%..."</p><h4 className="font-bold mt-3">Ana Bush</h4><p className="text-sm text-gray-500">General Manager Supply Chain</p></div>
-            <div className="bg-white p-6 rounded-xl shadow"><div className="flex gap-1 mb-3">{[...Array(5)].map((_,i) => <FaStar key={i} className="text-yellow-400"/>)}</div><p className="italic text-gray-600">"Volza helped me discover a new product with 50% margin..."</p><h4 className="font-bold mt-3">Johannes Ohl</h4><p className="text-sm text-gray-500">Head - Sales & Business Development</p></div>
+            <div className="bg-white p-6 rounded-xl shadow"><div className="flex gap-1 mb-3">{[...Array(5)].map((_,i) => <FaStar key={i} className="text-yellow-400"/>)}</div><p className="italic text-gray-600">"Thanks to EximData, my profits have gone up by 40%..."</p><h4 className="font-bold mt-3">Rashid</h4><p className="text-sm text-gray-500">Manager Procurement</p></div>
+            <div className="bg-white p-6 rounded-xl shadow"><div className="flex gap-1 mb-3">{[...Array(5)].map((_,i) => <FaStar key={i} className="text-yellow-400"/>)}</div><p className="italic text-gray-600">"Due to EximData reports, we reduced import duty by 30%..."</p><h4 className="font-bold mt-3">Ana Bush</h4><p className="text-sm text-gray-500">General Manager Supply Chain</p></div>
+            <div className="bg-white p-6 rounded-xl shadow"><div className="flex gap-1 mb-3">{[...Array(5)].map((_,i) => <FaStar key={i} className="text-yellow-400"/>)}</div><p className="italic text-gray-600">"EximData helped me discover a new product with 50% margin..."</p><h4 className="font-bold mt-3">Johannes Ohl</h4><p className="text-sm text-gray-500">Head - Sales & Business Development</p></div>
           </div>
         </div>
       </FadeInUp>
@@ -290,7 +290,7 @@ export default function Countries() {
       <FadeInUp className="py-16" style={{ backgroundColor: BG_WHITE }}>
         <div className="container mx-auto px-6">
           <h2 className="text-3xl font-bold text-center mb-4" style={{ color: PRIMARY_COLOR }}>Explore our exciting pricing</h2>
-          <p className="text-center text-gray-600 mb-8">Volza's Solution gives you 100x return in Six Months!</p>
+          <p className="text-center text-gray-600 mb-8">EximData's Solution gives you 100x return in Six Months!</p>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
             <div className="border rounded-xl p-6 text-center"><h3 className="text-xl font-bold">New Free Trial</h3><p className="text-3xl font-bold text-primary mb-2">$0</p><button className="w-full py-2 bg-primary text-white rounded-lg">Sign Up</button></div>
             <div className="border rounded-xl p-6 text-center relative"><div className="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-xs px-2 py-0.5 rounded-full">Bestseller</div><h3 className="text-xl font-bold">Startup</h3><p className="text-3xl font-bold text-primary mb-2">$1,500<small className="text-sm">/Annually</small></p><button className="w-full py-2 bg-primary text-white rounded-lg">Sign Up</button></div>
