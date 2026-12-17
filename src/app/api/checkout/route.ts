@@ -21,15 +21,10 @@ export async function POST(req: NextRequest) {
   }
 
   try {
-    const { package: selectedPackage, cardDetails } = await req.json();
+    const { package: selectedPackage } = await req.json();
 
     if (!['basic', 'standard', 'premium'].includes(selectedPackage)) {
       return NextResponse.json({ message: 'Invalid package' }, { status: 400 });
-    }
-
-    // Dummy card validation
-    if (!cardDetails || !cardDetails.cardNumber || !cardDetails.cvv) {
-      return NextResponse.json({ message: 'Invalid card details' }, { status: 400 });
     }
 
     await connectToDatabase();
